@@ -1,0 +1,107 @@
+/* Arquivo de estilo do projeto */
+body {
+    background: #000000bb; 
+    color: #333;
+    font-family: sans-serif, Arial;
+    display: flex; /* Flexbox para centralizar */
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; /* Altura total da tela */
+    margin: 0;
+}
+
+.formulario {
+    background: #0000009c;
+    padding: 16px; 
+    border-radius: 8px;
+    width: 350px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #0084ff;
+    margin-bottom: 24px;
+}
+
+label {
+    display: block; 
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 16px; 
+    color: #ffffff;
+}
+
+input {
+    width: 100%; /* Largura 100% */
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #3700ff;
+    border-radius: 8px; /* Bordas arredondadas */
+    box-sizing: border-box;
+}
+
+input:disabled {
+    background-color: #E3F2FD;
+    color: #555;
+    font-weight: bold;
+    border: 1px solid #b3d4fc;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-calcular {
+    background: #1976D2;
+    color: #fff;
+}
+
+.btn-calcular:hover {
+    background: #0D47A1;
+}
+
+.btn-limpar {
+    background: #ff0000;
+    color: #ffffff;
+    margin-top: 8px;
+}
+
+.btn-limpar:hover {
+    background: #000000;
+}
+
+#resultado {
+    padding: 16px;
+    background: #E3F2FD;
+    border-left: 4px solid #0D47A1;
+    margin-top: 24px;
+    text-align: center;
+    display: none; /* Oculto por padrão */
+}
+
+#resultado p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#resultado h3 {
+    margin: 8px 0 0 0;
+    color: #0D47A1;
+    font-size: 24px;
+}
+
+.isencao-msg {
+    margin-top: 8px !important;
+    color: #2e7d32 !important; /* Verde para destacar a isenção */
+    font-size: 13px !important;
+}
